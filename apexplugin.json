@@ -1,0 +1,35 @@
+{
+    "name": "APEX Is Mobile Check",
+    "version": "26.06.08",
+    "description": "Process plug-in to check if Page is loaded from a mobile or desktop device.",
+    "keywords": ["oracle", "apex", "plugin", "process", "mobile"],
+    "homepage": "https://github.com/businessdb/APEX-Is-Mobile-Check",
+    "bugs": {
+        "url": "https://github.com/businessdb/APEX-Is-Mobile-Check",
+        "email": "office@business-db.com"
+    },
+    "license": "MIT",
+    "commercial": "No",
+    "commercially_supported": "Yes",
+    "author": {
+        "name": "Business DB",
+        "email" : "office@business-db.com",
+        "url" : "https://business-db.com/"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/businessdb/APEX-Is-Mobile-Check.git"
+    },
+    "oracle": {
+        "versions": ["18c", "19c", "21c", "23c", "23ai", "26ai"],
+        "apex": {
+            "versions": ["21.1", "21.2", "22.1", "22.2", "23.1", "23.2", "24.1", "24.2", "26.1"],
+            "plugin": {
+                "internalName": "BUSINESS.DB.APEX.IS.MOBILE.CHECK",
+                "type": "region",
+                "demo": "https://my.business-db.com/ords/r/apps/plugin",
+                "previewImage": "https://github.com/businessdb/APEX-Is-Mobile-Check/blob/main/screenshot.png?raw=true"
+            }
+        }
+    }
+}
