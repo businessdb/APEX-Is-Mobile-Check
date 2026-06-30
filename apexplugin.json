@@ -27,7 +27,7 @@
             "plugin": {
                 "internalName": "BUSINESS.DB.APEX.IS.MOBILE.CHECK",
                 "type": "region",
-                "demo": "https://my.business-db.com/ords/r/apps/plugin",
+                "demo": "https://my.business-db.com/ords/r/apps/public-plug-in-s",
                 "previewImage": "https://github.com/businessdb/APEX-Is-Mobile-Check/blob/main/screenshot.png?raw=true"
             }
         }
